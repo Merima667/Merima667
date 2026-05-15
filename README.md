@@ -1,21 +1,14 @@
 ## Hi, I'm Merima! 👋
 
-<!--
-**Merima667/Merima667** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an IT student at International Burch University in Sarajevo, Bosnia and Herzegovina,
+passionate about Data Science, AI and Software Quality Assurance — continuously growing
+through every project I build.
 
-I'm a developer from Bosnia and Herzegovina, passionate about Data Science and AI, and continuously growing through every project I build.
+### 🔍 What I'm focused on
+- Exploring software quality assurance and testing methodologies
+- Practicing API testing with Postman and bug tracking with JIRA
+- Learning Data Science and AI concepts
 
-📫 Connect with me
-
-LinkedIn: https://www.linkedin.com/in/merimabalihodzic/
-
-Email: merimabalihodzic05@gmail.com
+### 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/merimabalihodzic/
+- Email: merimabalihodzic05@gmail.com
